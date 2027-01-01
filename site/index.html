@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<title>Tsugi: японские слова</title>
+<meta name="claude:search" content="A quiet game for learning Japanese words from zero, with a Russian and an English interface. Everything Japanese is shown in romaji only. The player walks down a cracked path of stepping stones through ink-painted places of Japan, matches words with meanings and with sound in short lessons, and mends each stone with gold. Points, streaks, badges, spaced review, a dictionary. Also: language learning app, Duolingo-like Japanese course, vocabulary quiz, kintsugi, wabi-sabi.">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="description" content="Тихая игра, чтобы выучить японские слова с нуля: только ромадзи, озвучка и нарисованный тушью путь по Японии. A quiet game to learn Japanese words in romaji, in Russian and English.">
+<meta name="theme-color" content="#d9d4c7">
+<meta name="format-detection" content="telephone=no">
+<meta name="apple-mobile-web-app-title" content="Tsugi">
+<link rel="manifest" href="manifest.json">
+<link rel="icon" href="img/icon-192.png">
+<link rel="apple-touch-icon" href="img/icon-180.png">
+<!-- share -->
+<!-- /share -->
+<link rel="stylesheet" href="css/fonts.css">
+<link rel="stylesheet" href="css/app.css">
+</head>
+<body>
+<div id="app">
+  <div id="bar"><div id="top"></div></div>
+  <nav id="nav" aria-label="Разделы"></nav>
+  <main id="main"><p class="boot">Tsugi</p></main>
+  <aside id="side" aria-label="Сегодня"></aside>
+</div>
+<div id="play" hidden></div>
+<dialog id="sheet" tabindex="-1"></dialog>
+<script src="js/i18n.js"></script>
+<script src="js/course.js"></script>
+<script src="js/content.js"></script>
+<script src="js/art.js"></script>
+<script src="js/store.js"></script>
+<script src="js/audio.js"></script>
+<script src="js/device.js"></script>
+<script src="js/lesson.js"></script>
+<script src="js/match.js"></script>
+<script src="js/app.js"></script>
+</body>
+</html>

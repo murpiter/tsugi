@@ -1,0 +1,245 @@
+# Level 1. Format is described in README.md. Kana and kanji are for the voice and for checks only: they never reach the site.
+@u1 | torii | Привет и спасибо / Hello and thank you | Остров Миядзима / Miyajima island
+tip | В японском нет родов, а глагол не меняется по лицам. Слоги звучат ровно, черта над гласной делает её вдвое длиннее: ō это долгое «о». / Japanese has no genders and no plurals to learn, and verbs do not change with the person. Syllables are even, and a line over a vowel makes it twice as long: ō is a long “o”.
+lore | Красные ворота стоят прямо в море. Они не вкопаны, а держатся собственным весом. В отлив к ним можно дойти пешком по мокрому песку. / The red gate stands in the sea itself. It is not buried in the ground and keeps upright by its own weight. At low tide you can walk up to it over the wet sand.
+- Здравствуй / Hello
+  konnichiwa | こんにちわ | こんにちは | здравствуйте, добрый день | hello, good afternoon | Последний слог это частица wa. | The last syllable is the particle wa.
+  ohayo | おはよう ございます | おはようございます | доброе утро | good morning | Друзьям говорят коротко: ohayō. | To friends, just ohayō.
+  konbanwa | こんばんわ | こんばんは | добрый вечер | good evening
+  sayonara | さようなら | さようなら | прощайте, до свидания | goodbye, farewell | Звучит как прощание надолго. | Sounds like a parting for a long time.
+  hai | はい | はい | да | yes
+  iie | いいえ | いいえ | нет | no
+- Вежливость / Being polite
+  arigato | ありがとう ございます | ありがとうございます | спасибо | thank you | Друзьям говорят коротко: arigatō. | To friends, just arigatō.
+  sumimasen | すみません | すみません | извините | excuse me | Так и просят прощения, и окликают прохожего. | Both an apology and a way to get someone's attention.
+  onegaishimasu | おねがい します | お願いします | прошу вас, пожалуйста | please, I ask you
+  dozo | どうぞ | どうぞ | вот, возьмите | here you are, go ahead | Говорят, когда что-то предлагают или пропускают вперёд. | Said when offering something or letting someone go first.
+  doitashimashite | どう いたしまして | どういたしまして | не за что | you're welcome
+  gomennasai | ごめん なさい | ごめんなさい | прости меня | I'm sorry | Теплее и проще, чем sumimasen. | Warmer and plainer than sumimasen.
+- Встреча и прощание / Meeting and parting
+  hajimemashite | はじめまして | 初めまして | приятно познакомиться | nice to meet you
+  namae | なまえ | 名前 | имя | name
+  genki | げんき | 元気 | бодрый, в порядке | well, lively
+  daijobu | だいじょうぶ | 大丈夫 | всё хорошо, ничего страшного | all right, no problem
+  mataashita | また あした | また明日 | до завтра | see you tomorrow
+  oyasuminasai | おやすみ なさい | お休みなさい | спокойной ночи | good night
+> おげんき です か？ | お元気ですか？ | Как у вас дела? | How are you? | ogenki = бодрый, вежливо = well, politely ; desu = вежливое «есть» = polite “is” ; ka = вопрос = a spoken question mark
+> はい、 げんき です。 | はい、元気です。 | Да, у меня всё хорошо. | Yes, I'm well.
+> おなまえ わ？ | お名前は？ | Как вас зовут? | What is your name? | onamae = имя, вежливо = name, politely ; wa = то, о чём речь = marks the topic
+> すみません、 だいじょうぶ です か？ | すみません、大丈夫ですか？ | Извините, всё в порядке? | Excuse me, are you all right?
+> こんにちわ、 はじめまして。 | こんにちは、初めまして。 | Здравствуйте, приятно познакомиться. | Hello, nice to meet you.
+
+@u2 | tearoom | Я, вы, это / I, you, this | Чайная комната, Киото / A tea room in Kyoto
+tip | Порядок такой: о чём речь, частица wa, потом что об этом известно, и в конце desu. Вопрос получается, если добавить ka. Слова «я» и «вы» часто опускают. / The order is: what we talk about, the particle wa, then what we say about it, with desu at the end. Add ka and it is a question. “I” and “you” are often left out.
+lore | Вход в чайную комнату такой низкий, что кланяется каждый, кто бы он ни был. У встречи за чаем есть правило ichi-go ichi-e: один раз, одна встреча. Ровно такой она уже не повторится. / The door of a tea room is so low that everyone bows, whoever they are. A meeting over tea has a saying, ichi-go ichi-e: one time, one meeting. It will never come again in just the same way.
+- Кто здесь / Who is here
+  watashi | わたし | 私 | я | I
+  anata | あなた | あなた | вы, ты | you | Чаще обращаются по имени и добавляют -san. | More often people use the name with -san.
+  hito | ひと | 人 | человек | person
+  tomodachi | ともだち | 友達 | друг | friend
+  sensei | せんせい | 先生 | учитель | teacher
+  gakusei | がくせい | 学生 | студент | student
+- Это и то / This and that
+  kore | これ | これ | это, у меня | this, by me
+  sore | それ | それ | это, у вас | that, by you
+  are | あれ | あれ | вон то | that over there
+  nani | なに | 何 | что? | what? | Перед desu звучит как nan. | Before desu it becomes nan.
+  dare | だれ | 誰 | кто? | who?
+  hon | ほん | 本 | книга | book
+- Страна и язык / Country and language
+  nihon | ^にほん | 日本 | Япония | Japan
+  nihongo | ^にほんご | 日本語 | японский язык | Japanese language
+  nihonjin | ^にほんじん | 日本人 | японец, японка | Japanese person
+  eigo | えいご | 英語 | английский язык | English language
+  kuni | くに | 国 | страна | country
+  kotoba | ことば | 言葉 | слово, речь | word, speech
+> わたし わ がくせい です。 | 私は学生です。 | Я студент. | I am a student.
+> これ わ なん です か？ | これは何ですか？ | Что это? | What is this? | nan = что = what
+> あの ひと わ だれ です か？ | あの人は誰ですか？ | Кто тот человек? | Who is that person? | ano = тот, вон тот = that, over there
+> わたし の ともだち です。 | 私の友達です。 | Это мой друг. | This is my friend. | no = чей, какой = of, 's
+> せんせい わ ^にほんじん です。 | 先生は日本人です。 | Учитель японец. | The teacher is Japanese.
+> これ わ ^にほんご の ほん です。 | これは日本語の本です。 | Это книга на японском. | This is a book in Japanese.
+
+@u3 | funaya | Еда и вода / Food and water | Рыбацкая деревня Инэ / Ine, a fishing village
+tip | Глагол стоит в самом конце, а перед ним частица o показывает, на что направлено действие: sakana o tabemasu, «рыбу ем». Вежливое окончание -masu годится для настоящего и будущего. Для отказа оно меняется на -masen. / The verb comes last, and the particle o before it shows what the action is done to: sakana o tabemasu, “fish eat”. The polite ending -masu works for now and for the future. To say no, it turns into -masen.
+lore | Дома здесь стоят у самой воды: внизу лодка, наверху живут люди. Море приходит прямо под пол. Перед едой говорят itadakimasu, «смиренно принимаю», и это благодарность всем, кто ловил, растил и готовил. / The houses stand right at the water: the boat lives below, the people above, and the sea comes in under the floor. Before eating you say itadakimasu, “I humbly receive”, a thank you to everyone who fished, grew and cooked.
+- На столе / On the table
+  mizu | みず | 水 | вода | water
+  ocha | おちゃ | お茶 | зелёный чай | green tea
+  gohan | ごはん | ご飯 | рис, еда | rice, meal
+  sakana | さかな | 魚 | рыба | fish
+  niku | にく | 肉 | мясо | meat
+  tamago | たまご | 卵 | яйцо | egg
+- Ещё вкусное / More on the plate
+  yasai | やさい | 野菜 | овощи | vegetables
+  kudamono | くだもの | 果物 | фрукты | fruit
+  pan | パン | パン | хлеб | bread | Слово приплыло с португальцами. | The word came with the Portuguese.
+  kohi | コーヒー | コーヒー | кофе | coffee
+  shio | しお | 塩 | соль | salt
+  osake | おさけ | お酒 | саке, алкоголь | sake, alcohol
+- За едой / At the meal
+  tabemasu | たべます | 食べます | есть, кушать | to eat | В словаре: taberu. | In a dictionary: taberu.
+  nomimasu | のみます | 飲みます | пить | to drink | В словаре: nomu. | In a dictionary: nomu.
+  kaimasu | かいます | 買います | покупать | to buy | В словаре: kau. | In a dictionary: kau.
+  oishii | おいしい | おいしい | вкусный | tasty
+  kudasai | ください | ください | дайте, пожалуйста | please give me
+  itadakimasu | いただきます | いただきます | благодарю за еду | thanks for the food | Говорят перед едой, вместо «приятного аппетита». | Said before the first bite.
+> みず お ください。 | 水をください。 | Воды, пожалуйста. | Water, please. | o = на что направлено действие = marks the object
+> さかな お たべます。 | 魚を食べます。 | Я ем рыбу. | I eat fish.
+> おちゃ お のみます か？ | お茶を飲みますか？ | Будете пить чай? | Will you have some tea?
+> この さかな わ おいしい です。 | この魚はおいしいです。 | Эта рыба вкусная. | This fish is tasty. | kono = этот = this
+> なに お たべます か？ | 何を食べますか？ | Что будете есть? | What will you eat?
+> にく わ たべません。 | 肉は食べません。 | Мясо я не ем. | I don't eat meat. | tabemasen = не есть = not to eat
+
+@u4 | ryokan | Дом и семья / Home and family | Рёкан в Гиндзане / A ryokan in Ginzan
+tip | «Есть» бывает двух видов. Про людей и животных говорят imasu, про вещи arimasu. Место отмечает частица ni, а того, кто там есть, частица ga. / There are two ways to say “there is”. Use imasu for people and animals, arimasu for things. The particle ni marks the place, and ga marks who or what is there.
+lore | Рёкан это старая гостиница с татами, горячим источником и фонарями у входа. Обувь снимают на пороге. Вернувшись домой, говорят tadaima, а в ответ слышат okaeri nasai. / A ryokan is an old inn with tatami floors, a hot spring and lanterns at the door. Shoes come off at the threshold. Coming home you say tadaima, and someone answers okaeri nasai.
+- Дом / The house
+  ie | いえ | 家 | дом | house
+  heya | へや | 部屋 | комната | room
+  mado | まど | 窓 | окно | window
+  niwa | にわ | 庭 | сад | garden
+  ofuro | おふろ | お風呂 | ванна, купание | bath
+  futon | ふとん | 布団 | футон, постель | futon, bedding
+- Семья / Family
+  kazoku | かぞく | 家族 | семья | family
+  okasan | おかあさん | お母さん | мама | mother | О своей маме чужим людям говорят haha. | Speaking to others about your own: haha.
+  otosan | おとうさん | お父さん | папа | father | О своём папе чужим людям говорят chichi. | Speaking to others about your own: chichi.
+  oniisan | おにいさん | お兄さん | старший брат | older brother
+  onesan | おねえさん | お姉さん | старшая сестра | older sister
+  kodomo | こども | 子供 | ребёнок | child
+- Дома / At home
+  tadaima | ただいま | ただいま | я дома! | I'm home!
+  okaerinasai | おかえり なさい | お帰りなさい | с возвращением | welcome back
+  neko | ねこ | 猫 | кошка | cat
+  inu | いぬ | 犬 | собака | dog
+  imasu | います | います | быть, о живых | there is, living | В словаре: iru. | In a dictionary: iru.
+  arimasu | あります | あります | быть, о вещах | there is, a thing | В словаре: aru. | In a dictionary: aru.
+> ねこ が います。 | 猫がいます。 | Здесь есть кошка. | There is a cat. | ga = тот, кто есть = marks who or what
+> へや に まど が あります。 | 部屋に窓があります。 | В комнате есть окно. | There is a window in the room. | ni = где, куда = in, at, to
+> おかあさん わ にわ に います。 | お母さんは庭にいます。 | Мама в саду. | Mother is in the garden.
+> おふろ わ あります か？ | お風呂はありますか？ | Здесь есть ванна? | Is there a bath?
+> かぞく わ ^にほん に います。 | 家族は日本にいます。 | Моя семья в Японии. | My family is in Japan.
+
+@u5 | temple | Куда ведёт дорога / Where the road goes | Храм Ямадэра / Yamadera temple
+tip | Куда идёшь, показывает ni или e, а на чём едешь, показывает de: densha de, «на поезде». Частица e пишется знаком he, но читается «э». / Where you are going takes ni or e, and what you travel by takes de: densha de, “by train”.
+lore | К верхнему залу ведёт около тысячи каменных ступеней среди старых криптомерий. Триста с лишним лет назад сюда поднялся поэт Басё и написал о тишине, в которой голоса цикад уходят в скалы. / About a thousand stone steps climb to the upper hall among old cedars. More than three hundred years ago the poet Basho came up here and wrote of a stillness in which the cicadas' voices sink into the rocks.
+- Места / Places
+  michi | みち | 道 | дорога, путь | road, way
+  machi | まち | 町 | город, городок | town
+  yama | やま | 山 | гора | mountain
+  eki | えき | 駅 | станция, вокзал | train station
+  otera | おてら | お寺 | буддийский храм | Buddhist temple
+  mise | みせ | 店 | магазин, лавка | shop
+- Где? / Where?
+  doko | どこ | どこ | где? | where?
+  koko | ここ | ここ | здесь | here
+  soko | そこ | そこ | там, у вас | there, by you
+  asoko | あそこ | あそこ | вон там | over there
+  migi | みぎ | 右 | правая сторона | right side
+  hidari | ひだり | 左 | левая сторона | left side
+- В путь / Setting off
+  ikimasu | いきます | 行きます | идти, ехать | to go | В словаре: iku. | In a dictionary: iku.
+  kimasu | きます | 来ます | приходить | to come | В словаре: kuru. | In a dictionary: kuru.
+  kaerimasu | かえります | 帰ります | возвращаться | to go home, to return | В словаре: kaeru. | In a dictionary: kaeru.
+  arukimasu | あるきます | 歩きます | идти пешком | to walk | В словаре: aruku. | In a dictionary: aruku.
+  densha | でんしゃ | 電車 | поезд, электричка | train
+  kuruma | くるま | 車 | машина | car
+> えき わ どこ です か？ | 駅はどこですか？ | Где станция? | Where is the station?
+> おてら わ あそこ です。 | お寺はあそこです。 | Храм вон там. | The temple is over there.
+> やま に いきます。 | 山に行きます。 | Я иду в горы. | I am going to the mountains.
+> まち え いきます か？ | 町へ行きますか？ | Вы едете в город? | Are you going to town? | e = куда = to, towards
+> でんしゃ で かえります。 | 電車で帰ります。 | Я вернусь на поезде. | I will go home by train. | de = на чём, чем = by, with
+> ひだり に みせ が あります。 | 左に店があります。 | Слева есть лавка. | There is a shop on the left.
+
+@u6 | garden | Числа и камни / Numbers and stones | Сад камней Рёандзи / The stone garden of Ryoanji
+tip | Числа складываются как камешки: jū это десять, go это пять, jūgo это пятнадцать. Вещи поштучно считают иначе: hitotsu, futatsu. / Numbers add up like pebbles: jū is ten, go is five, jūgo is fifteen. Things are counted with other words: hitotsu, futatsu.
+lore | В саду пятнадцать камней на расчёсанном гравии. Где бы ты ни сел на веранде, хотя бы один останется скрыт. Увидеть всё сразу нельзя, и в этом весь сад. / The garden has fifteen stones on raked gravel. Wherever you sit on the veranda, at least one stays hidden. You cannot see everything at once, and that is the whole garden.
+- От одного до шести / One to six
+  ichi | いち | 一 | один | one
+  ni | に | 二 | два | two
+  san | さん | 三 | три | three
+  yon | よん | 四 | четыре | four | Бывает и shi, но это слово звучит как «смерть». | Also shi, but that sounds like “death”.
+  go | ご | 五 | пять | five
+  roku | ろく | 六 | шесть | six
+- От семи до тысячи / Seven to a thousand
+  nana | なな | 七 | семь | seven | Бывает и shichi. | Also shichi.
+  hachi | はち | 八 | восемь | eight
+  kyu | きゅう | 九 | девять | nine | Бывает и ku. | Also ku.
+  ju | じゅう | 十 | десять | ten
+  hyaku | ひゃく | 百 | сто | hundred
+  sen | せん | 千 | тысяча | thousand
+- Сколько? / How much?
+  ikura | いくら | いくら | сколько стоит? | how much?
+  en | えん | 円 | иена | yen
+  okane | おかね | お金 | деньги | money
+  ishi | いし | 石 | камень | stone
+  hitotsu | ひとつ | 一つ | одна штука | one thing
+  futatsu | ふたつ | 二つ | две штуки | two things
+> これ わ いくら です か？ | これはいくらですか？ | Сколько это стоит? | How much is this?
+> ひゃく えん です。 | 百円です。 | Сто иен. | One hundred yen.
+> コーヒー お ふたつ ください。 | コーヒーを二つください。 | Два кофе, пожалуйста. | Two coffees, please.
+> にわ に いし が あります。 | 庭に石があります。 | В саду есть камни. | There are stones in the garden.
+> おかね が ありません。 | お金がありません。 | Денег нет. | There is no money. | arimasen = нет, не быть = there is not
+
+@u7 | sakura | Время проходит / Time goes by | Гора Ёсино / Mount Yoshino
+tip | Слова о времени просто ставят в начало: kyō, ashita. Им обычно не нужна частица. Будущее звучит так же, как настоящее. / Words for time simply go first: kyō, ashita. They usually need no particle. The future sounds the same as the present.
+lore | Сакура цветёт около недели. Любят её не вопреки этому, а поэтому. Светлая грусть о том, что всё проходит, называется mono no aware. / Cherry trees bloom for about a week. They are loved not in spite of that but because of it. The gentle sadness at things passing is called mono no aware.
+- Когда? / When?
+  ima | いま | 今 | сейчас | now
+  kyo | きょう | 今日 | сегодня | today
+  ashita | あした | 明日 | завтра | tomorrow
+  kino | きのう | 昨日 | вчера | yesterday
+  asa | あさ | 朝 | утро | morning
+  yoru | よる | 夜 | ночь | night
+- Времена года / Seasons
+  haru | はる | 春 | весна | spring
+  natsu | なつ | 夏 | лето | summer
+  aki | あき | 秋 | осень | autumn
+  fuyu | ふゆ | 冬 | зима | winter
+  kisetsu | きせつ | 季節 | время года | season
+  toshi | とし | 年 | год | year
+- Небо и цветы / Sky and flowers
+  ame-rain | あめ | 雨 | дождь | rain
+  yuki | ゆき | 雪 | снег | snow
+  kaze-wind | かぜ | 風 | ветер | wind
+  hana-flower | はな | 花 | цветок | flower
+  sakura | さくら | 桜 | сакура, вишня | cherry blossom
+  tsuki | つき | 月 | луна | moon
+> いま わ はる です。 | 今は春です。 | Сейчас весна. | It is spring now.
+> きょう わ あめ です。 | 今日は雨です。 | Сегодня дождь. | It is rainy today.
+> あした おてら に いきます。 | 明日お寺に行きます。 | Завтра я иду в храм. | Tomorrow I am going to the temple.
+> さくら わ はる の はな です。 | 桜は春の花です。 | Сакура это весенний цветок. | Sakura is a flower of spring.
+> ゆき が ふります。 | 雪が降ります。 | Идёт снег. | Snow falls. | furimasu = падать с неба = to fall from the sky
+> はな が ちります。 | 花が散ります。 | Цветы опадают. | The blossoms are falling. | chirimasu = опадать = to scatter, to fall
+
+@u8 | fuji | Какой он / What it is like | Озеро Кавагути / Lake Kawaguchi
+tip | Слова на -i ставят прямо перед предметом: ōkii yama, «большая гора». Словам вроде shizuka и kirei нужна связка na: shizuka na yama. Частица ne в конце значит «правда?». / Words ending in -i go right before the thing: ōkii yama, “a big mountain”. Words like shizuka and kirei need a little na: shizuka na yama. The particle ne at the end means “isn't it?”.
+lore | Фудзи видно не всегда: чаще всего гора прячется в облаках, особенно летом. Поэтому ясное холодное утро у озера здесь считают подарком. / Fuji does not always show itself: most days it hides in cloud, above all in summer. So a clear cold morning by the lake is taken as a gift.
+- Большой и маленький / Big and small
+  okii | おおきい | 大きい | большой | big
+  chiisai | ちいさい | 小さい | маленький | small
+  atarashii | あたらしい | 新しい | новый | new
+  furui | ふるい | 古い | старый, о вещах | old, of things
+  takai | たかい | 高い | высокий, дорогой | high, expensive
+  yasui | やすい | 安い | дешёвый | cheap
+- Хорошо и плохо / Good and bad
+  ii | いい | いい | хороший | good
+  warui | わるい | 悪い | плохой | bad
+  samui | さむい | 寒い | холодно, о погоде | cold, of weather
+  atsui-weather | あつい | 暑い | жарко | hot, of weather
+  shizuka | しずか | 静か | тихий, спокойный | quiet, calm
+  kirei | きれい | きれい | красивый, чистый | beautiful, clean
+- Смотрю и слушаю / Looking and listening
+  mimasu | みます | 見ます | смотреть, видеть | to see, to look | В словаре: miru. | In a dictionary: miru.
+  kikimasu | ききます | 聞きます | слушать, слышать | to listen, to hear | В словаре: kiku. | In a dictionary: kiku.
+  hanashimasu | はなします | 話します | говорить | to speak | В словаре: hanasu. | In a dictionary: hanasu.
+  wakarimasu | わかります | 分かります | понимать | to understand | В словаре: wakaru. | In a dictionary: wakaru.
+  suki | すき | 好き | нравится | liked, I like it
+  totemo | とても | とても | очень | very
+> ^ふじさん わ おおきい です。 | 富士山は大きいです。 | Гора Фудзи большая. | Mount Fuji is big. | Fujisan = гора Фудзи = Mount Fuji
+> きょう わ さむい です ね。 | 今日は寒いですね。 | Холодно сегодня, правда? | Cold today, isn't it? | ne = правда? = isn't it?
+> とても きれい です。 | とてもきれいです。 | Очень красиво. | It is very beautiful.
+> ^にほんご が わかります か？ | 日本語が分かりますか？ | Вы понимаете по-японски? | Do you understand Japanese?
+> しずか な やま が すき です。 | 静かな山が好きです。 | Мне нравятся тихие горы. | I like quiet mountains. | na = связка перед предметом = links it to the thing
+> あさ、 やま お みます。 | 朝、山を見ます。 | Утром я смотрю на гору. | In the morning I look at the mountain.

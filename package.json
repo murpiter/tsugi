@@ -1,0 +1,15 @@
+{
+  "name": "tsugi",
+  "version": "1.0.0",
+  "private": true,
+  "description": "A quiet game for learning Japanese words in romaji, in Russian and English",
+  "scripts": {
+    "start": "python3 -m http.server 8124 --directory site",
+    "build": "node tools/build.js",
+    "check:content": "node tools/build_course.js check && node tools/check_content.js",
+    "check:play": "node tools/check.js http://localhost:8124/ shots play",
+    "check:touch": "node tools/touch.js http://localhost:8124/",
+    "check:phones": "mkdir -p shots && node tools/phones.js http://localhost:8124/ shots"
+  },
+  "devDependencies": { "playwright": "^1.48.0" }
+}
