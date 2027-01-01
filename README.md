@@ -54,7 +54,7 @@ To render again:
     node tools/build_course.js dump | python3 tools/pick_audio.py MODEL_DIR     # picks the clearest take for new words
     node tools/build_course.js dump | python3 tools/make_audio.py MODEL_DIR site/audio
 
-Known limit: no native speaker has checked the recordings. A speech recogniser understood all but a handful of them; the weakest single words are ocha, pan, shio, toshi and hyaku.
+Known limit: no native speaker has checked the recordings. A speech recogniser understood 177 of the 189 finished clips; the doubtful ones are hon, ocha, heya, go, hyaku, toshi, pan, shio, ie, en, Nihonjin and "Hyaku en desu".
 
 ## Pictures
 
